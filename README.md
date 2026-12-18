@@ -1,19 +1,26 @@
-#  Hi, I'm Geoffrey Mabeya
+#  Hi, I'm Eska
 
 ##  About Me  
-Web Scraper | Python Developer | Data Extraction Specialist  
-Passionate about automation, data mining, and web crawling  
+Data annotator | AI Trainer | Python Developer | Data Extraction Specialist  
+Passionate about LLMs, frontier AI, automation, data mining, Web3 and Blockchain technology 
 Freelancer on Upwork and Fiverr.
-LinkedIn profile [LinkedIn](https://www.linkedin.com/in/geoffrey-mabeya-33b28335a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+
 
 
 ##  Skills  
- Python (Selenium, BeautifulSoup, Scrapy, Playwright)  
- Web Scraping & Automation  
- API Data Extraction  
- Data Cleaning & Organization 
+  	AI data annotation and labeling
+   Human-in-the-loop AI training
+  	AI-generated response evaluation
+  	Instruction following and guideline adherence
+  	Data quality assessment
+  	Text classification and categorization
+  	Content relevance assessment
+  	Structured data processing
+  	Analytical reasoning
+  	Consistency and accuracy review
+
 
 ##  Contact Me  
- Email: mabeyageoffrey9@gmail.com  
+ Email: mabeyageoffrey9@gmail.com, keska003@gmail.com  
  Upwork: https://www.upwork.com/freelancers/~01ba0daaef8cd6346a 
- Linkedin: https://ke.linkedin.com/in/geoffrey-mabeya-33b28335a
+ 
